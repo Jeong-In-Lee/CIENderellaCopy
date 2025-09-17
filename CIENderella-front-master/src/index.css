@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+	.all-\[unset\] {
+		all: unset;
+	}
+}
+
+:root {
+	--bg-color: #b7d5f4; /* 기본 배경색 */
+}
+
+.bg-dynamic {
+	background-color: var(--bg-color);
+}
